@@ -1,4 +1,4 @@
-const CORE_CACHE='f32rpx-core-v3',PDF_CACHE='f32rpx-pdf';
+const CORE_CACHE='f32rpx-core-v4',PDF_CACHE='f32rpx-pdf';
 const CORE=['./','./index.html','./offline.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CORE_CACHE).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
